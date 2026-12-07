@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Twitch Resgate Remover",
+  "version": "1.0.0",
+  "description": "Oculta mensagens automáticas de resgate de recompensas no chat da Twitch.",
+  "icons": {
+    "128": "128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.twitch.tv/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
